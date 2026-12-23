@@ -1,0 +1,11 @@
+order_id,customer_id,city,product_id,quantity,items_total_pkr,delivery_charge_pkr,total_pkr,status,payment_method,order_date,delivered_date
+SE-10001,C001,Karachi,SE-P001,1,3499,0,3499,Delivered,JazzCash,2026-12-14,2026-12-17
+SE-10002,C002,Lahore,SE-P006,1,3299,0,3299,Shipped,COD,2026-12-21,
+SE-10003,C003,Islamabad,SE-P003,1,6999,0,6999,Confirmed,Card,2026-12-23,
+SE-10004,C004,Multan,SE-P010,2,2598,200,2798,Out for Delivery,COD,2026-12-19,
+SE-10005,C005,Peshawar,SE-P012,1,3799,0,3799,Delivered,Easypaisa,2026-12-03,2026-12-08
+SE-10006,C006,Quetta,SE-P007,1,4499,0,4499,Return Requested,Card,2026-12-12,2026-12-18
+SE-10007,C007,Faisalabad,SE-P002,1,2899,200,3099,Cancelled,COD,2026-12-15,
+SE-10008,C008,Karachi,SE-P004,2,2998,200,3198,Refunded,Easypaisa,2026-12-05,2026-12-07
+SE-10009,C001,Karachi,SE-P009,1,2499,200,2699,Delivered,ShopEasy Wallet,2026-12-18,2026-12-21
+SE-10010,C009,Hyderabad,SE-P011,1,2599,200,2799,Confirmed,COD,2026-12-22,

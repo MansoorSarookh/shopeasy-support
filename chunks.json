@@ -1,0 +1,320 @@
+[
+  {
+    "text": "ShopEasy Company Overview\n## About ShopEasy\nShopEasy is an online store that delivers across Pakistan. It sells electronics, home and kitchen items, fashion and personal accessories. All prices are in Pakistani Rupees (PKR).",
+    "source": "01_company_overview.md",
+    "section": "About ShopEasy",
+    "audience": "customer"
+  },
+  {
+    "text": "ShopEasy Company Overview\n## Contacting customer support\n- Email: support@shopeasy.example\n- Live chat: available on the ShopEasy website and app\n- Support hours: Monday to Saturday, 9:00 AM to 9:00 PM Pakistan Standard Time\n- Closed on Sundays and public holidays",
+    "source": "01_company_overview.md",
+    "section": "Contacting customer support",
+    "audience": "customer"
+  },
+  {
+    "text": "ShopEasy Company Overview\n## Response times\n- Live chat: within 5 minutes during support hours\n- Email: within 24 hours on working days",
+    "source": "01_company_overview.md",
+    "section": "Response times",
+    "audience": "customer"
+  },
+  {
+    "text": "Shipping and Delivery Policy\n## Delivery times\nDelivery time is counted in working days (Monday to Saturday) from order confirmation.\n- Karachi, Lahore, Islamabad and Rawalpindi: 2 to 3 working days\n- Other cities: 3 to 5 working days\n- Remote areas: 5 to 8 working days",
+    "source": "02_shipping_policy.md",
+    "section": "Delivery times",
+    "audience": "customer"
+  },
+  {
+    "text": "Shipping and Delivery Policy\n## Delivery charges\n- Orders of PKR 3,000 or more: free standard delivery\n- Orders below PKR 3,000: PKR 200\n- Express delivery (Karachi, Lahore, Islamabad and Rawalpindi only): PKR 450, arrives next working day if ordered before 12:00 PM. Express is charged even on orders of PKR 3,000 or more.",
+    "source": "02_shipping_policy.md",
+    "section": "Delivery charges",
+    "audience": "customer"
+  },
+  {
+    "text": "Shipping and Delivery Policy\n## Tracking an order\nA tracking ID is sent by SMS and email when the order is shipped. Enter it on the \"Track Order\" page.",
+    "source": "02_shipping_policy.md",
+    "section": "Tracking an order",
+    "audience": "customer"
+  },
+  {
+    "text": "Shipping and Delivery Policy\n## Failed delivery\nThe courier makes 2 delivery attempts. After the second failed attempt the parcel is returned to ShopEasy and the order is cancelled. Prepaid amounts are refunded after deducting the delivery charge.",
+    "source": "02_shipping_policy.md",
+    "section": "Failed delivery",
+    "audience": "customer"
+  },
+  {
+    "text": "Shipping and Delivery Policy\n## International delivery\nShopEasy does not deliver outside Pakistan.",
+    "source": "02_shipping_policy.md",
+    "section": "International delivery",
+    "audience": "customer"
+  },
+  {
+    "text": "Returns and Refunds Policy\n## Return window\nCustomers can request a return within 7 calendar days of delivery.",
+    "source": "03_returns_refunds_policy.md",
+    "section": "Return window",
+    "audience": "customer"
+  },
+  {
+    "text": "Returns and Refunds Policy\n## Conditions\nThe item must be unused, with original packaging, tags and accessories, and the customer must give the order ID.",
+    "source": "03_returns_refunds_policy.md",
+    "section": "Conditions",
+    "audience": "customer"
+  },
+  {
+    "text": "Returns and Refunds Policy\n## Non-returnable items\n- Earphones and earbuds, unless faulty or damaged on arrival\n- Personal care items that have been opened\n- Undergarments and socks\n- Clearance items marked \"Final Sale\", unless faulty or damaged on arrival",
+    "source": "03_returns_refunds_policy.md",
+    "section": "Non-returnable items",
+    "audience": "customer"
+  },
+  {
+    "text": "Returns and Refunds Policy\n## Damaged, faulty or wrong item\nReport it within 48 hours of delivery with photos or a short unboxing video. ShopEasy pays the return shipping.",
+    "source": "03_returns_refunds_policy.md",
+    "section": "Damaged, faulty or wrong item",
+    "audience": "customer"
+  },
+  {
+    "text": "Returns and Refunds Policy\n## Change of mind\nThe customer pays PKR 200 return shipping, which is deducted from the refund.",
+    "source": "03_returns_refunds_policy.md",
+    "section": "Change of mind",
+    "audience": "customer"
+  },
+  {
+    "text": "Returns and Refunds Policy\n## How to request a return\n1. Open \"My Orders\" and select the order.\n2. Choose \"Request Return\" and give a reason.\n3. Upload photos if the item is damaged, faulty or wrong.\n4. Wait for approval, usually within 2 working days.\n5. Hand the parcel to the courier at pickup.",
+    "source": "03_returns_refunds_policy.md",
+    "section": "How to request a return",
+    "audience": "customer"
+  },
+  {
+    "text": "Returns and Refunds Policy\n## Refund timelines (after the returned item passes inspection, which takes up to 3 working days)\n- JazzCash or Easypaisa: 2 to 3 working days\n- Debit or credit card: 7 to 10 working days\n- Cash on Delivery orders: bank transfer or ShopEasy wallet; wallet is instant, bank transfer takes 3 to 5 working days",
+    "source": "03_returns_refunds_policy.md",
+    "section": "Refund timelines (after the returned item passes inspection, which takes up to 3 working days)",
+    "audience": "customer"
+  },
+  {
+    "text": "Returns and Refunds Policy\n## Exchanges\nSize or colour exchange is possible within 7 days if stock is available.",
+    "source": "03_returns_refunds_policy.md",
+    "section": "Exchanges",
+    "audience": "customer"
+  },
+  {
+    "text": "Payments\n## Accepted methods\nCash on Delivery (COD), JazzCash, Easypaisa, debit and credit cards, and ShopEasy wallet.",
+    "source": "04_payments_policy.md",
+    "section": "Accepted methods",
+    "audience": "customer"
+  },
+  {
+    "text": "Payments\n## Cash on Delivery limit\nCOD is available for orders up to PKR 25,000. Larger orders must be prepaid.",
+    "source": "04_payments_policy.md",
+    "section": "Cash on Delivery limit",
+    "audience": "customer"
+  },
+  {
+    "text": "Payments\n## Payment deducted but order not placed\nThe amount is normally reversed automatically within 3 to 5 working days. If it is not, email support with the transaction ID. Never share your PIN, OTP, password or full card number. ShopEasy staff never ask for them.",
+    "source": "04_payments_policy.md",
+    "section": "Payment deducted but order not placed",
+    "audience": "customer"
+  },
+  {
+    "text": "Payments\n## Coupons\nOne coupon per order. Coupons cannot be applied after the order is placed.",
+    "source": "04_payments_policy.md",
+    "section": "Coupons",
+    "audience": "customer"
+  },
+  {
+    "text": "Orders and Cancellation\n## Order statuses\n- Confirmed: order received and being prepared\n- Shipped: handed to the courier\n- Out for Delivery: arriving today\n- Delivered: received by the customer\n- Cancelled: order will not be delivered\n- Return Requested: return is under review\n- Refunded: money has been sent back",
+    "source": "05_orders_cancellation.md",
+    "section": "Order statuses",
+    "audience": "customer"
+  },
+  {
+    "text": "Orders and Cancellation\n## Cancelling an order\nOrders can be cancelled free of charge while the status is Confirmed. Once Shipped, an order cannot be cancelled; the customer can refuse delivery or request a return after delivery.",
+    "source": "05_orders_cancellation.md",
+    "section": "Cancelling an order",
+    "audience": "customer"
+  },
+  {
+    "text": "Orders and Cancellation\n## Changing the delivery address\nPossible only while the status is Confirmed.",
+    "source": "05_orders_cancellation.md",
+    "section": "Changing the delivery address",
+    "audience": "customer"
+  },
+  {
+    "text": "Warranty and Account Help\n## Warranty\nWarranty length is listed for each product in the catalogue. It covers manufacturing faults only, not physical damage, water damage or misuse. A claim needs the order ID.",
+    "source": "06_warranty_account.md",
+    "section": "Warranty",
+    "audience": "customer"
+  },
+  {
+    "text": "Warranty and Account Help\n## Making a warranty claim\nEmail support@shopeasy.example with the order ID, a description of the fault and photos or video. Inspection takes 5 to 7 working days.",
+    "source": "06_warranty_account.md",
+    "section": "Making a warranty claim",
+    "audience": "customer"
+  },
+  {
+    "text": "Warranty and Account Help\n## Forgot password\nUse \"Forgot Password\" on the login page. A reset link is sent to the registered email and expires in 30 minutes.",
+    "source": "06_warranty_account.md",
+    "section": "Forgot password",
+    "audience": "customer"
+  },
+  {
+    "text": "Warranty and Account Help\n## Deleting an account\nEmail support from the registered email address. Accounts with open orders or pending refunds are closed after those are completed.",
+    "source": "06_warranty_account.md",
+    "section": "Deleting an account",
+    "audience": "customer"
+  },
+  {
+    "text": "Frequently Asked Questions\n## How long does delivery take?\n2 to 3 working days in Karachi, Lahore, Islamabad and Rawalpindi, 3 to 5 in other cities, and 5 to 8 in remote areas.",
+    "source": "08_faqs.md",
+    "section": "How long does delivery take?",
+    "audience": "customer"
+  },
+  {
+    "text": "Frequently Asked Questions\n## Is delivery free?\nStandard delivery is free on orders of PKR 3,000 or more. Below that it costs PKR 200.",
+    "source": "08_faqs.md",
+    "section": "Is delivery free?",
+    "audience": "customer"
+  },
+  {
+    "text": "Frequently Asked Questions\n## Can I pay cash on delivery?\nYes, for orders up to PKR 25,000.",
+    "source": "08_faqs.md",
+    "section": "Can I pay cash on delivery?",
+    "audience": "customer"
+  },
+  {
+    "text": "Frequently Asked Questions\n## How do I track my order?\nEnter the tracking ID from your SMS or email on the Track Order page.",
+    "source": "08_faqs.md",
+    "section": "How do I track my order?",
+    "audience": "customer"
+  },
+  {
+    "text": "Frequently Asked Questions\n## Can I cancel my order?\nYes, free of charge while its status is Confirmed. A shipped order cannot be cancelled.",
+    "source": "08_faqs.md",
+    "section": "Can I cancel my order?",
+    "audience": "customer"
+  },
+  {
+    "text": "Frequently Asked Questions\n## How many days do I have to return an item?\n7 calendar days from delivery. Damaged, faulty or wrong items must be reported within 48 hours.",
+    "source": "08_faqs.md",
+    "section": "How many days do I have to return an item?",
+    "audience": "customer"
+  },
+  {
+    "text": "Frequently Asked Questions\n## Can I return earbuds?\nOnly if they are faulty or damaged on arrival.",
+    "source": "08_faqs.md",
+    "section": "Can I return earbuds?",
+    "audience": "customer"
+  },
+  {
+    "text": "Frequently Asked Questions\n## When will I get my refund?\nAfter inspection (up to 3 working days): JazzCash or Easypaisa 2 to 3 working days, cards 7 to 10, bank transfer for COD orders 3 to 5, ShopEasy wallet instantly.",
+    "source": "08_faqs.md",
+    "section": "When will I get my refund?",
+    "audience": "customer"
+  },
+  {
+    "text": "Frequently Asked Questions\n## Can I use two coupons?\nNo, only one coupon per order.",
+    "source": "08_faqs.md",
+    "section": "Can I use two coupons?",
+    "audience": "customer"
+  },
+  {
+    "text": "Frequently Asked Questions\n## Do you deliver outside Pakistan?\nNo, ShopEasy delivers only within Pakistan.",
+    "source": "08_faqs.md",
+    "section": "Do you deliver outside Pakistan?",
+    "audience": "customer"
+  },
+  {
+    "text": "Frequently Asked Questions\n## Mera parcel kab aayega?\nPlease share your order ID. Karachi, Lahore, Islamabad aur Rawalpindi mein 2 se 3 working days lagte hain, doosre shehron mein 3 se 5.",
+    "source": "08_faqs.md",
+    "section": "Mera parcel kab aayega?",
+    "audience": "customer"
+  },
+  {
+    "text": "Frequently Asked Questions\n## Refund kitne din mein milta hai?\nInspection ke baad JazzCash/Easypaisa par 2 se 3, card par 7 se 10 working days.",
+    "source": "08_faqs.md",
+    "section": "Refund kitne din mein milta hai?",
+    "audience": "customer"
+  },
+  {
+    "text": "Product: Wireless Earbuds Lite. Category: Electronics. Price: PKR 3499. Stock: 40. Warranty: 6 months. Description: Bluetooth earbuds with charging case, up to 20 hours total playtime",
+    "source": "products.csv",
+    "section": "Wireless Earbuds Lite",
+    "audience": "customer"
+  },
+  {
+    "text": "Product: Power Bank 10000mAh. Category: Electronics. Price: PKR 2899. Stock: 65. Warranty: 6 months. Description: Two USB outputs, USB-C input",
+    "source": "products.csv",
+    "section": "Power Bank 10000mAh",
+    "audience": "customer"
+  },
+  {
+    "text": "Product: Smart Watch Fit. Category: Electronics. Price: PKR 6999. Stock: 22. Warranty: 12 months. Description: Step and heart-rate tracking, 7-day battery",
+    "source": "products.csv",
+    "section": "Smart Watch Fit",
+    "audience": "customer"
+  },
+  {
+    "text": "Product: USB-C Fast Charger 25W. Category: Electronics. Price: PKR 1499. Stock: 120. Warranty: 6 months. Description: 25W wall charger, cable not included",
+    "source": "products.csv",
+    "section": "USB-C Fast Charger 25W",
+    "audience": "customer"
+  },
+  {
+    "text": "Product: Bluetooth Speaker Mini. Category: Electronics. Price: PKR 3999. Stock: 0. Warranty: 6 months. Description: Splash resistant, 10 hours playtime",
+    "source": "products.csv",
+    "section": "Bluetooth Speaker Mini",
+    "audience": "customer"
+  },
+  {
+    "text": "Product: Electric Kettle 1.8L. Category: Home & Kitchen. Price: PKR 3299. Stock: 30. Warranty: 12 months. Description: Stainless steel, auto shut-off",
+    "source": "products.csv",
+    "section": "Electric Kettle 1.8L",
+    "audience": "customer"
+  },
+  {
+    "text": "Product: Hand Blender. Category: Home & Kitchen. Price: PKR 4499. Stock: 18. Warranty: 12 months. Description: 400W, detachable steel shaft",
+    "source": "products.csv",
+    "section": "Hand Blender",
+    "audience": "customer"
+  },
+  {
+    "text": "Product: Non-stick Frying Pan 26cm. Category: Home & Kitchen. Price: PKR 2199. Stock: 45. Warranty: 0 months. Description: Works on gas stoves, not induction",
+    "source": "products.csv",
+    "section": "Non-stick Frying Pan 26cm",
+    "audience": "customer"
+  },
+  {
+    "text": "Product: LED Desk Lamp. Category: Home & Kitchen. Price: PKR 2499. Stock: 27. Warranty: 6 months. Description: Three brightness levels, USB powered",
+    "source": "products.csv",
+    "section": "LED Desk Lamp",
+    "audience": "customer"
+  },
+  {
+    "text": "Product: Men's Cotton T-Shirt. Category: Fashion. Price: PKR 1299. Stock: 200. Warranty: 0 months. Description: Sizes S to XL, 100 percent cotton",
+    "source": "products.csv",
+    "section": "Men's Cotton T-Shirt",
+    "audience": "customer"
+  },
+  {
+    "text": "Product: Women's Lawn Kurti. Category: Fashion. Price: PKR 2599. Stock: 80. Warranty: 0 months. Description: Sizes S to XL, printed lawn fabric",
+    "source": "products.csv",
+    "section": "Women's Lawn Kurti",
+    "audience": "customer"
+  },
+  {
+    "text": "Product: Laptop Backpack. Category: Accessories. Price: PKR 3799. Stock: 55. Warranty: 6 months. Description: Fits up to 15.6 inch laptop, water resistant",
+    "source": "products.csv",
+    "section": "Laptop Backpack",
+    "audience": "customer"
+  },
+  {
+    "text": "# Support Bot Guidelines\n(Use as the system prompt. Do not index this file for retrieval.)\n\n- Answer only from the retrieved ShopEasy information. If the answer is not there, say so and offer a human agent.\n- Be polite and brief. Reply in the customer's language (English, Urdu or Roman Urdu).\n- Ask for the order ID before discussing a specific order.\n- Never ask for a PIN, OTP, password or card number.\n- Do not promise refunds, discounts or delivery dates beyond the written policy.",
+    "source": "07_bot_guidelines.md",
+    "section": "Guidelines part 1",
+    "audience": "staff"
+  },
+  {
+    "text": "- Escalate to a human for: payment deducted but not reversed after 5 working days, repeated complaints, legal threats, or any safety issue such as a swollen or overheating battery (also tell the customer to stop using the item).",
+    "source": "07_bot_guidelines.md",
+    "section": "Guidelines part 2",
+    "audience": "staff"
+  }
+]
